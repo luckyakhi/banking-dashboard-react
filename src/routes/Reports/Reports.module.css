@@ -1,0 +1,43 @@
+@import '../../lib/tokens.css';
+
+.container {
+  padding: var(--space-lg);
+}
+
+.filterContainer {
+  margin-bottom: var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: var(--space-sm);
+  text-align: left;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.link,
+.button {
+  margin-right: var(--space-sm);
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  cursor: pointer;
+  font-size: 0.85rem;
+  text-decoration: underline;
+}
+
+.button:last-child,
+.link:last-child {
+  margin-right: 0;
+}

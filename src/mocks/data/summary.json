@@ -1,0 +1,131 @@
+{
+  "delayed": 8,
+  "issues": 3,
+  "pendingReview": 5,
+  "donut": [
+    { "status": "Submitted", "count": 4 },
+    { "status": "Pending", "count": 2 },
+    { "status": "Review", "count": 2 },
+    { "status": "Draft", "count": 2 }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "user": "Ashley Rivera",
+      "action": "submitted a report",
+      "time": "7 h ago",
+      "avatar": "https://avatars.dicebear.com/api/initials/AR.svg"
+    },
+    {
+      "id": "e2",
+      "user": "Michael Brown",
+      "action": "witting on a report",
+      "time": "1 d ago",
+      "avatar": "https://avatars.dicebear.com/api/initials/MB.svg"
+    },
+    {
+      "id": "e3",
+      "user": "Sophia Davis",
+      "action": "submitted a report",
+      "time": "1 d ago",
+      "avatar": "https://avatars.dicebear.com/api/initials/SD.svg"
+    }
+  ],
+  "milestones": [
+    { "date": "2021-04-01" },
+    { "date": "2021-04-02" },
+    { "date": "2021-04-03" },
+    { "date": "2021-04-04" },
+    { "date": "2021-04-05" },
+    { "date": "2021-04-06" },
+    { "date": "2021-04-07" },
+    { "date": "2021-04-08" },
+    { "date": "2021-04-09" },
+    { "date": "2021-04-10" },
+    { "date": "2021-04-11" },
+    { "date": "2021-04-12" },
+    { "date": "2021-04-13", "today": true },
+    { "date": "2021-04-14" },
+    { "date": "2021-04-15" },
+    { "date": "2021-04-16" },
+    { "date": "2021-04-17" },
+    { "date": "2021-04-18" },
+    { "date": "2021-04-19" },
+    { "date": "2021-04-20" },
+    { "date": "2021-04-21" },
+    { "date": "2021-04-22" },
+    { "date": "2021-04-23" },
+    { "date": "2021-04-24" },
+    { "date": "2021-04-25" },
+    { "date": "2021-04-26" },
+    { "date": "2021-04-27" },
+    { "date": "2021-04-28" },
+    { "date": "2021-04-29" },
+    { "date": "2021-04-30" }
+  ],
+  "reports": [
+    {
+      "id": "r1",
+      "name": "Q1 Financial Report",
+      "status": "Submitted",
+      "submissionDate": "Apr 16, 2021",
+      "waitingOn": "Emily Chen"
+    },
+    {
+      "id": "r2",
+      "name": "Annual Summary",
+      "status": "Submitted",
+      "submissionDate": "Apr 13, 2021",
+      "waitingOn": "Alex Wong"
+    },
+    {
+      "id": "r3",
+      "name": "Alnnuual Summary",
+      "status": "Pending",
+      "submissionDate": "Dec 13, 2021",
+      "waitingOn": "Sarah Lee"
+    },
+    {
+      "id": "r4",
+      "name": "Submitting Report",
+      "status": "Pending",
+      "submissionDate": "Apr 12, 2021",
+      "waitingOn": "John Smith"
+    },
+    {
+      "id": "r5",
+      "name": "August Summary",
+      "status": "Review",
+      "submissionDate": "Apr 16, 2021",
+      "waitingOn": "Jonn Smith"
+    },
+    {
+      "id": "r6",
+      "name": "John Smith",
+      "status": "Review",
+      "submissionDate": "Apr 16, 2021",
+      "waitingOn": "Tony Suean"
+    },
+    {
+      "id": "r7",
+      "name": "Robert Hillpon",
+      "status": "Draft",
+      "submissionDate": "Apr 16, 2021",
+      "waitingOn": "John Smith"
+    },
+    {
+      "id": "r8",
+      "name": "Sainsbury Danum",
+      "status": "Submitted",
+      "submissionDate": "Apr 16, 2021",
+      "waitingOn": "John Smith"
+    },
+    {
+      "id": "r9",
+      "name": "Miller Osborne",
+      "status": "Draft",
+      "submissionDate": "Apr 13, 2021",
+      "waitingOn": "John Scraff"
+    }
+  ]
+}

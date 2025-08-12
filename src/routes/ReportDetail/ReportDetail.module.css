@@ -1,0 +1,36 @@
+@import '../../lib/tokens.css';
+
+.container {
+  padding: var(--space-lg);
+}
+
+.backLink {
+  color: var(--color-primary);
+  text-decoration: underline;
+  margin-bottom: var(--space-md);
+  display: inline-block;
+}
+
+.meta {
+  display: flex;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.downloadButton {
+  background-color: var(--color-primary);
+  color: #fff;
+  border: none;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  margin-bottom: var(--space-md);
+}
+
+.historyList {
+  list-style: disc inside;
+  margin: 0;
+  padding-left: var(--space-md);
+}

@@ -1,0 +1,200 @@
+@import '../../lib/tokens.css';
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.kpiRow {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-md);
+}
+
+.tableCard {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  overflow-x: auto;
+}
+
+.tableHeader h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-md);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: var(--space-sm) var(--space-xs);
+}
+
+.table thead th {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.sortButton {
+  background: none;
+  border: none;
+  font-size: 0.8rem;
+  cursor: pointer;
+  color: var(--color-primary);
+}
+
+.actionsHeader {
+  text-align: right;
+}
+
+.actionsCell {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.actionLink,
+.actionButton {
+  color: var(--color-primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: var(--space-sm);
+  text-decoration: underline;
+  font-size: 0.85rem;
+}
+
+.actionButton:last-child,
+.actionLink:last-child {
+  margin-right: 0;
+}
+
+.donutCard,
+.calendarCard,
+.eventsCard {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-md);
+}
+
+.donutWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--space-md);
+}
+
+.donut {
+  width: 120px;
+  height: 120px;
+  transform: rotate(-90deg);
+}
+
+.donut circle {
+  fill: none;
+  stroke-width: 3;
+}
+
+.donutLabel {
+  fill: var(--color-text);
+  font-size: 0.9rem;
+  text-anchor: middle;
+  transform: rotate(90deg);
+}
+
+.legend {
+  list-style: none;
+  margin: 0;
+  padding-left: var(--space-md);
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--space-sm);
+}
+
+.legendColor {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  margin-right: var(--space-xs);
+}
+
+.legendLabel {
+  font-size: 0.85rem;
+}
+
+.calendar {
+  margin-top: var(--space-md);
+}
+
+.calendarHeader {
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+
+.calendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.calendarDayHeader {
+  font-size: 0.75rem;
+  text-align: center;
+  padding: var(--space-xs);
+  color: var(--color-muted);
+}
+
+.calendarDay {
+  text-align: center;
+  padding: var(--space-xs);
+  border-radius: var(--radius-sm);
+}
+
+.calendarDayToday {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+.eventsList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.eventItem {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--space-md);
+}
+
+.eventAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: var(--space-sm);
+}
+
+.eventTime {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
